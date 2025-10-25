@@ -1,0 +1,91 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+body {
+  margin: 24px;
+  background-color: #1a1a1c;
+  color: white;
+  padding: 40px 0px;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 19px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 11px 11px;
+  background-color: transparent;
+  font-size: 13px;
+  width: 560px;
+  border: 1px solid #ddd;
+  color: white;
+}
+input::placeholder {
+  color: white;
+}
+input:focus {
+  outline: none;
+}
+button {
+  padding: 11px 20px;
+  border: 1px solid #ddd;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+}
+table {
+  margin: auto;
+  width: 63%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+tr {
+  border-bottom: 1px solid #f0f0f0;
+}
+td {
+  padding: 15px 8px;
+  vertical-align: middle;
+  font-size: 14px;
+}
+.cell-name {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 140px;
+  max-width: 160px;
+}
+.coin-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.name-text {
+  font-weight: 600;
+}
+.symbol {
+  text-transform: uppercase;
+  width: 60px;
+}
+.numeric {
+  text-align: right;
+  font-feature-settings: "tnum";
+  white-space: nowrap;
+}
+.muted {
+  color: #666;
+  font-size: 13px;
+}
+.positive {
+  color: #137333;
+}
+.negative {
+  padding-left: 50px;
+  color: #c42b2b;
+}
